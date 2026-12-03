@@ -59,8 +59,8 @@ Search Engines for Investigation Domains/IP Addresses.
 
 Tools that help you collect email addresses. Usually the search requires the domain of the company.
 
-* [theHarvester](https://github.com/laramies/theHarvester) ⭐ 18,509 | 🐛 16 | 🌐 Python | 📅 2026-12-01
-* [h8mail](https://github.com/khast3x/h8mail) ⭐ 5,401 | 🐛 40 | 🌐 Python | 📅 2023-08-15 - Email OSINT & Password breach hunting tool
+* [theHarvester](https://github.com/laramies/theHarvester) ⭐ 18,526 | 🐛 14 | 🌐 Python | 📅 2026-12-02
+* [h8mail](https://github.com/khast3x/h8mail) ⭐ 5,404 | 🐛 40 | 🌐 Python | 📅 2023-08-15 - Email OSINT & Password breach hunting tool
 * [Poastal](https://github.com/jakecreps/poastal) ⭐ 600 | 🐛 11 | 🌐 Python | 📅 2024-04-08 - Tool that provides valuable information on any email address
 * [Eyes](https://github.com/N0rz3/Eyes) ⚠️ Archived - Email osint tool
 * [EmailFinder](https://github.com/Josue87/EmailFinder) ⚠️ Archived - Search emails from a domain through search engines
@@ -87,14 +87,14 @@ Tools for automatic search of subdomains. Most of them require API keys to work 
 
 ### Tools
 
-* [Spiderfoot](https://github.com/smicallef/spiderfoot) ⭐ 25,164 | 🐛 425 | 🌐 Python | 📅 2026-04-13
-* [theHarvester](https://github.com/laramies/theHarvester) ⭐ 18,509 | 🐛 16 | 🌐 Python | 📅 2026-12-01
-* [Amass](https://github.com/OWASP/Amass) ⭐ 15,583 | 🐛 265 | 🌐 Go | 📅 2026-12-01
-* [Photon](https://github.com/s0md3v/Photon) ⭐ 13,446 | 🐛 63 | 🌐 Python | 📅 2026-10-17 - Incredibly fast crawler designed for OSINT.
-* [Bbot](https://github.com/blacklanternsecurity/bbot) ⭐ 11,397 | 🐛 37 | 🌐 Python | 📅 2026-12-01
+* [Spiderfoot](https://github.com/smicallef/spiderfoot) ⭐ 25,200 | 🐛 425 | 🌐 Python | 📅 2026-04-13
+* [theHarvester](https://github.com/laramies/theHarvester) ⭐ 18,526 | 🐛 14 | 🌐 Python | 📅 2026-12-02
+* [Amass](https://github.com/OWASP/Amass) ⭐ 15,587 | 🐛 265 | 🌐 Go | 📅 2026-12-03
+* [Photon](https://github.com/s0md3v/Photon) ⭐ 13,452 | 🐛 63 | 🌐 Python | 📅 2026-10-17 - Incredibly fast crawler designed for OSINT.
+* [Bbot](https://github.com/blacklanternsecurity/bbot) ⭐ 11,429 | 🐛 38 | 🌐 Python | 📅 2026-12-02
 * [Sudomy](https://github.com/screetsec/Sudomy) ⭐ 2,449 | 🐛 42 | 🌐 Shell | 📅 2024-06-27
 * [GooFuzz](https://github.com/m3n0sd0n4ld/GooFuzz) ⭐ 1,599 | 🐛 0 | 🌐 Shell | 📅 2025-12-21 - Enumerate directories, files, subdomains or parameters without leaving evidence on the target's serve
-* [alterx](https://github.com/projectdiscovery/alterx) ⭐ 1,032 | 🐛 29 | 🌐 Go | 📅 2026-12-01 - Fast and customizable subdomain wordlist generator using DSL.
+* [alterx](https://github.com/projectdiscovery/alterx) ⭐ 1,032 | 🐛 18 | 🌐 Go | 📅 2026-12-02 - Fast and customizable subdomain wordlist generator using DSL.
 * [Subdominator](https://github.com/RevoltSecurities/Subdominator) ⭐ 815 | 🐛 4 | 🌐 Python | 📅 2026-10-07
 * [SubGPT](https://github.com/s0md3v/SubGPT) ⚠️ Archived - SubGPT looks at subdomains you have already discovered for a domain and uses BingGPT to find more.
 * [sub.Monitor](https://github.com/e1abrador/sub.Monitor) ⭐ 171 | 🐛 2 | 🌐 Python | 📅 2024-01-30 - Passive subdomain continous monitoring tool
@@ -117,16 +117,16 @@ Tools for automatic search of subdomains. Most of them require API keys to work 
 
 Tools for passive collection and analysis URLs
 
-* [Spiderfoot](https://github.com/smicallef/spiderfoot) ⭐ 25,164 | 🐛 425 | 🌐 Python | 📅 2026-04-13
-* [theHarvester](https://github.com/laramies/theHarvester) ⭐ 18,509 | 🐛 16 | 🌐 Python | 📅 2026-12-01
-* [Gau](https://github.com/lc/gau) ⭐ 5,195 | 🐛 32 | 🌐 Go | 📅 2026-10-12
-* [Waymore](https://github.com/xnl-h4ck3r/waymore) ⭐ 2,807 | 🐛 4 | 🌐 Python | 📅 2026-06-11
+* [Spiderfoot](https://github.com/smicallef/spiderfoot) ⭐ 25,200 | 🐛 425 | 🌐 Python | 📅 2026-04-13
+* [theHarvester](https://github.com/laramies/theHarvester) ⭐ 18,526 | 🐛 14 | 🌐 Python | 📅 2026-12-02
+* [Gau](https://github.com/lc/gau) ⭐ 5,197 | 🐛 32 | 🌐 Go | 📅 2026-10-12
+* [Waymore](https://github.com/xnl-h4ck3r/waymore) ⭐ 2,808 | 🐛 4 | 🌐 Python | 📅 2026-06-11
 * [urlhunter](https://github.com/utkusen/urlhunter) ⭐ 1,704 | 🐛 0 | 🌐 Go | 📅 2025-01-23 - a recon tool that allows searching on URLs that are exposed via shortener services
 * [GooFuzz](https://github.com/m3n0sd0n4ld/GooFuzz) ⭐ 1,599 | 🐛 0 | 🌐 Shell | 📅 2025-12-21 - Enumerate directories, files, subdomains or parameters without leaving evidence on the target's serve
-* [Urlfinder](https://github.com/projectdiscovery/urlfinder) ⭐ 927 | 🐛 11 | 🌐 Go | 📅 2026-12-01
+* [Urlfinder](https://github.com/projectdiscovery/urlfinder) ⭐ 927 | 🐛 3 | 🌐 Go | 📅 2026-12-02
 * [Uscrapper](https://github.com/z0m31en7/Uscrapper) ⭐ 801 | 🐛 4 | 🌐 Python | 📅 2024-11-24 - Tool that allows users to extract various personal information from a website.
-* [Xurlfind3r](https://github.com/hueristiq/xurlfind3r) ⭐ 737 | 🐛 0 | 🌐 Go | 📅 2026-11-07
-* [Ominis-Osint](https://github.com/AnonCatalyst/Ominis-Osint) ⭐ 661 | 🐛 1 | 🌐 Python | 📅 2026-11-30 - The tool extracts relevant information such as titles, URLs, and potential mentions of the query in the results.
+* [Xurlfind3r](https://github.com/hueristiq/xurlfind3r) ⭐ 738 | 🐛 0 | 🌐 Go | 📅 2026-11-07
+* [Ominis-Osint](https://github.com/AnonCatalyst/Ominis-Osint) ⭐ 662 | 🐛 1 | 🌐 Python | 📅 2026-11-30 - The tool extracts relevant information such as titles, URLs, and potential mentions of the query in the results.
 * [ronin-recon](https://github.com/ronin-rb/ronin-recon#readme) ⭐ 42 | 🐛 39 | 🌐 Ruby | 📅 2026-01-15 - Recursive recon engine and framework that can enumerate subdomains, DNS records, port scan, grab TLS certs, spider websites, and collect email addresses.
 * [Unja](https://github.com/ninjhacks/unja) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2022-08-03
 * [Rextracter.streamlit](https://rextracter.streamlit.app/) - Gathers links and analyses content
@@ -165,7 +165,7 @@ Threat Intelligence tools containing extensive company information, subdomains, 
 
 IP/Domain network analysis tools.
 
-* [IpInfo](https://ipinfo.io/) | [Cmd version](https://github.com/ipinfo/cli) ⭐ 2,240 | 🐛 3 | 🌐 Go | 📅 2026-10-29
+* [IpInfo](https://ipinfo.io/) | [Cmd version](https://github.com/ipinfo/cli) ⭐ 2,241 | 🐛 3 | 🌐 Go | 📅 2026-10-29
 * [Bgp.he](https://bgp.he.net/)
 * [whoistory](http://whoistory.com/)
 * [Asnlookup](https://asnlookup.com/)
@@ -188,7 +188,7 @@ Tools for viewing the DNS history of a domain.
 
 ## [](#-table-of-contents) Certifications
 
-* [Web-check](https://github.com/Lissy93/web-check) ⭐ 35,699 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01 + [Web version](https://web-check.as93.net/)
+* [Web-check](https://github.com/Lissy93/web-check) ⭐ 35,716 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 + [Web version](https://web-check.as93.net/)
 * [Crt.sh](https://crt.sh/)
 * [Crt.name](https://crt.name)
 
@@ -204,7 +204,7 @@ Tools for automated passive IP address/subnet scanning.
 
 * [Smap](https://github.com/s0md3v/Smap) ⭐ 3,320 | 🐛 1 | 🌐 Go | 📅 2026-08-15
 * [Nmap-censys](https://github.com/censys/nmap-censys) ⭐ 59 | 🐛 0 | 🌐 Lua | 📅 2021-12-03
-* [BrandShield](https://brand-checker.appwrite.network/) - Free passive 78-TLD RDAP domain registration, 28-variant DNSTwist lookalike/typosquatting DNS & MX scanner, and developer namespace checker ([open-source CLI](https://github.com/zColdWater/brandshield-cli) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-27)
+* [BrandShield](https://brand-checker.appwrite.network/) - Free passive 78-TLD RDAP domain registration, 28-variant DNSTwist lookalike/typosquatting DNS & MX scanner, and developer namespace checker ([open-source CLI](https://github.com/zColdWater/brandshield-cli) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02)
 
 ## [↑](#-table-of-contents) Microsoft Exchange
 
@@ -231,14 +231,14 @@ Tools for Google Dorks.
 
 Nickname search tools.
 
-* [Sherlock](https://github.com/sherlock-project/sherlock) ⭐ 120,024 | 🐛 455 | 🌐 Python | 📅 2026-12-01
-* [maigret](https://github.com/soxoj/maigret) ⭐ 41,495 | 🐛 75 | 🌐 Python | 📅 2026-12-01
-* [Social analyzer](https://github.com/qeeqbox/social-analyzer) ⭐ 24,650 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-08
-* [recon-ng](https://github.com/lanmaster53/recon-ng/) ⭐ 6,077 | 🐛 40 | 🌐 Python | 📅 2026-10-05
-* [snoop](https://github.com/snooppr/snoop) ⭐ 4,079 | 🐛 1 | 🌐 Python | 📅 2026-11-22
+* [Sherlock](https://github.com/sherlock-project/sherlock) ⭐ 120,435 | 🐛 448 | 🌐 Python | 📅 2026-12-03
+* [maigret](https://github.com/soxoj/maigret) ⭐ 41,531 | 🐛 86 | 🌐 Python | 📅 2026-12-02
+* [Social analyzer](https://github.com/qeeqbox/social-analyzer) ⭐ 24,656 | 🐛 27 | 🌐 JavaScript | 📅 2026-11-08
+* [recon-ng](https://github.com/lanmaster53/recon-ng/) ⭐ 6,080 | 🐛 40 | 🌐 Python | 📅 2026-10-05
+* [snoop](https://github.com/snooppr/snoop) ⭐ 4,079 | 🐛 1 | 🌐 Python | 📅 2026-12-02
 * [whatsmyname](https://github.com/webbreacher/whatsmyname) ⚠️ Archived
 * [nexfil](https://github.com/thewhiteh4t/nexfil) ⭐ 2,653 | 🐛 9 | 🌐 Python | 📅 2023-09-30
-* [socialscan](https://github.com/iojw/socialscan) ⭐ 1,875 | 🐛 15 | 🌐 Python | 📅 2026-10-28
+* [socialscan](https://github.com/iojw/socialscan) ⭐ 1,877 | 🐛 15 | 🌐 Python | 📅 2026-10-28
 * [userrecon](https://github.com/wishihab/userrecon) ⚠️ Archived
 * [Search4](https://github.com/0xknown/Search4) ⭐ 206 | 🐛 1 | 🌐 Python | 📅 2022-07-17
 * [SocialPath](https://github.com/woj-ciech/SocialPath) ⭐ 172 | 🐛 3 | 🌐 CSS | 📅 2021-01-26
@@ -254,8 +254,8 @@ Nickname search tools.
 
 Sometimes situations happen that require analysing an employee's phone number to get more information.
 
-* [GhostTrack](https://github.com/HunxByts/GhostTrack) ⭐ 21,015 | 🐛 150 | 🌐 Python | 📅 2024-01-11
-* [PhoneInfoga](https://github.com/sundowndev/PhoneInfoga) ⭐ 18,727 | 🐛 174 | 🌐 Go | 📅 2026-08-25 + [Web Demo](https://demo.phoneinfoga.crvx.fr/)
+* [GhostTrack](https://github.com/HunxByts/GhostTrack) ⭐ 21,029 | 🐛 150 | 🌐 Python | 📅 2024-01-11
+* [PhoneInfoga](https://github.com/sundowndev/PhoneInfoga) ⭐ 18,737 | 🐛 175 | 🌐 Go | 📅 2026-08-25 + [Web Demo](https://demo.phoneinfoga.crvx.fr/)
 * [BuscaPaginasBlancas](https://github.com/GeiserX/BuscaPaginasBlancas) ⚠️ Archived - Python tool for automated lookups on Spanish white pages (PaginasBlancas.es) to find phone numbers and addresses
 * [Osint.industries](https://osint.industries/)
 * [Emobiletracker](https://www.emobiletracker.com/)
@@ -275,7 +275,7 @@ Tools for searching, gathering information from cloud.
 ## [↑](#-table-of-contents) Information gathering tools
 
 * [Th3inspector](https://github.com/Moham3dRiahi/Th3inspector) ⭐ 2,686 | 🐛 13 | 🌐 Perl | 📅 2025-04-21
-* [Gasmask](https://github.com/twelvesec/gasmask) ⭐ 1,526 | 🐛 7 | 🌐 Python | 📅 2021-06-11
+* [Gasmask](https://github.com/twelvesec/gasmask) ⭐ 1,527 | 🐛 7 | 🌐 Python | 📅 2021-06-11
 * [Cylect.io](https://cylect.io/)
 
 ## [↑](-table-of-contents) Useful links
@@ -297,8 +297,8 @@ Some of the sites included might require registration or offer more data for $$$
 
 ***
 
-*Inspired by <https://github.com/jivoi/awesome-osint> ⭐ 31,502 | 🐛 3 | 📅 2026-11-29*
+*Inspired by <https://github.com/jivoi/awesome-osint> ⭐ 31,554 | 🐛 5 | 📅 2026-11-29*
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
